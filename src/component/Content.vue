@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 import Camera from "@/component/mode/Camera.vue";
 import Upload from "@/component/mode/Upload.vue";
 import PasteText from "@/component/mode/PasteText.vue";
