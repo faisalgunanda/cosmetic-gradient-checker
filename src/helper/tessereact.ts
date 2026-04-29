@@ -4,6 +4,7 @@ import { dangerIngredients } from "./dangerIngredients";
 import type { Ingredient } from "@/model/ingredient";
 
 export async function scanImage(image: string | File) {
+  useModeStore().setIngredients([]); // reset ingredients sebelum mulai scan
   const worker = await createWorker("eng");
   const ret = await worker.recognize(image);
   await worker.terminate();
